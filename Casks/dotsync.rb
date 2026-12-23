@@ -1,6 +1,6 @@
 cask "dotsync" do
-  version "27.3.1"
-  sha256 "1bfbdf791cb2848302244ddecf9aab9c8a64f674129eb9065e46ba09eea0679a"
+  version "27.4"
+  sha256 "44a5516a84d331e8525faa10c256280ee2f462f8906f9e82eada43c65935d254"
 
   url "https://github.com/BitForger/dotsync/releases/download/v#{version}/DotSync-#{version}.zip"
   name "DotSync"
